@@ -7,7 +7,7 @@
 		<meta name="author" content="Jonathan Gallardo-Kerth" />
 		<meta
 			name="description"
-			content="Resume of Jonathan Gallardo-Kerth, full-stack software engineer in Portland, OR — React, Next.js, Python, AWS/GCP serverless, Snowflake data pipelines, and production LLM integrations."
+			content="Resume of Jonathan Gallardo-Kerth, full-stack software engineer in Portland, OR. React, Next.js, Python, AWS/GCP serverless, Snowflake data pipelines, and production LLM integrations."
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
 				"@type": "Person",
 				"name": "Jonathan Gallardo-Kerth",
 				"jobTitle": "Full-Stack Software Engineer",
-				"email": "mailto:Jonathanpkerth@gmail.com",
+				"email": "mailto:jonathanpkerth@gmail.com",
 				"telephone": "+1-630-373-8754",
 				"url": "https://www.jonathankerth.com",
 				"sameAs": [
@@ -62,7 +62,7 @@
 					"Firestore",
 					"PostgreSQL",
 					"Snowflake",
-					"Data Engineering",
+					"JavaScript",
 					"Docker",
 					"CI/CD",
 					"Serverless Architecture",
@@ -89,8 +89,8 @@
 					<li>Portland, OR, USA</li>
 					<li><a href="tel:+16303738754">+1 (630) 373-8754</a></li>
 					<li>
-						<a href="mailto:Jonathanpkerth@gmail.com"
-							>Jonathanpkerth@gmail.com</a
+						<a href="mailto:jonathanpkerth@gmail.com"
+							>jonathanpkerth@gmail.com</a
 						>
 					</li>
 					<li>
@@ -98,7 +98,7 @@
 							href="https://www.jonathankerth.com"
 							target="_blank"
 							rel="noopener noreferrer"
-							>Jonathankerth.com</a
+							>jonathankerth.com</a
 						>
 					</li>
 					<li>
@@ -136,22 +136,20 @@
 				<article>
 					<h2>Professional Summary</h2>
 					<p>
-						Full-stack software engineer who ships
-						<strong>React</strong>/<strong>Next.js</strong> frontends,
-						<strong>Python</strong> and <strong>Node.js</strong> APIs, and
-						<strong>AWS</strong>/<strong>GCP</strong> serverless infrastructure,
-						with <strong>Snowflake</strong> ETL pipelines refreshing millions of
-						rows. AI-fluent in practice: builds production LLM features on the
-						<strong>Anthropic API</strong> and works agent-first with
-						<strong>Claude Code</strong> and <strong>Kiro</strong>.
+						Full-stack software engineer building <strong>React</strong>,
+						<strong>TypeScript</strong>, and <strong>Next.js</strong> apps and
+						the <strong>Python</strong> and <strong>Node.js</strong> APIs behind
+						them on <strong>AWS</strong> and <strong>GCP</strong>. Works across
+						UI, REST APIs, SQL databases, and LLM features, from real-time
+						operations dashboards to million-row pipelines.
 					</p>
 				</article>
 				<article>
 					<h2>Core Strengths</h2>
 					<ul class="pill-list">
-						<li>AI & LLM integration</li>
-						<li>Data-rich TypeScript, React & Next.js UIs</li>
-						<li>Scalable Python & Node.js APIs on AWS & GCP</li>
+						<li>React & Next.js frontend development</li>
+						<li>REST APIs with Python & Node.js</li>
+						<li>SQL databases & AWS serverless</li>
 					</ul>
 				</article>
 			</section>
@@ -173,51 +171,62 @@
 					</header>
 					<ul>
 						<li>
-							Helped build the storm-prediction tool from scratch — a Vite +
-							<strong>React</strong> UI serving ML crew forecasts with component
-							state, data fetching, and forecast views — providing day-2
-							support on <strong>AWS Amplify</strong> with Cognito auth and
-							Jenkins CI/CD.
+							Built a new full-stack outage dashboard, including the
+							<strong>Python</strong> API endpoints and
+							<strong>PostgreSQL</strong>
+							queries, that outage coordinators and leadership use to track open
+							and restored outages by location and feeder (15 daily users, up to
+							150 during storms).
+						</li>
+						<li>
+							Fixed outage pages timing out at the 30-second Lambda limit on ~1M
+							rows by paginating queries, indexing
+							<strong>Amazon RDS</strong> (PostgreSQL) views through
+							<strong>Liquibase</strong>, and loading summaries before the list,
+							cutting worst-case loads to 15 seconds.
+						</li>
+						<li>
+							Helped build the storm-prediction tool from scratch, a Vite +
+							<strong>React</strong> UI meteorologists use to decide how many
+							crews to stage before a storm and to predict damage to poles,
+							wires, and trees, with day-2 support on
+							<strong>AWS Amplify</strong>, Cognito, and Jenkins CI/CD.
 						</li>
 						<li>
 							Developed UI features across the real-time crew-dispatch dashboard
-							operators use to track field crews — the live
+							operators use to track field crews, including the live
 							<strong>AWS Location Services</strong> map and high-volume MUI
 							DataGrid, wired to <strong>API Gateway</strong> services behind
 							Cognito-scoped access.
 						</li>
 						<li>
-							Built the dispatcher upload tool — React UI with a
-							<strong>Lambda</strong> signed-URL workflow to <strong>S3</strong> —
-							and its crew-board TV display so crews see assignments from a TV
-							instead of crowding around one monitor.
+							Built the dispatcher upload tool (React UI with a
+							<strong>Lambda</strong> signed-URL workflow to
+							<strong>S3</strong>) and its crew-board TV display, used by 12
+							dispatchers several times a day, replacing paper boards that were
+							reprinted after every change.
 						</li>
 						<li>
-							Created the team's automated documentation system — docs regenerate
-							as code changes in our <strong>Kiro</strong> workflow (AWS's agentic
-							IDE) via Confluence, Jira, and Bitbucket <strong>MCP</strong>
-							servers — rehabilitating stale legacy docs, now standard
-							practice for all 20 engineers.
+							Built <strong>Kiro</strong> agents that update docs and Jira and
+							review PRs through Confluence, Jira, and Bitbucket
+							<strong>MCP</strong>
+							servers; all 20 engineers use the docs and Jira agents, cutting
+							doc updates from about an hour to a few minutes.
 						</li>
 						<li>
-							Built and maintained AWS <strong>Lambda</strong> services with
-							CloudFormation and <strong>Terraform</strong> to drive
-							<strong>Snowflake</strong> ETL pipelines refreshing millions of
-							rows every 15 minutes.
+							Built and maintained <strong>Python</strong> AWS
+							<strong>Lambda</strong> services (Boto3) with CloudFormation and
+							<strong>Terraform</strong> behind company-wide
+							<strong>Snowflake</strong> reporting, refreshing millions of rows
+							every 15 minutes, and add new pipelines as new source APIs come
+							online.
 						</li>
 						<li>
-							Led incident response as on-call across frontend, API, and data
-							layers — restoring 1M+ <strong>Snowflake</strong> rows in under
-							two hours, with RCAs and documentation to prevent future failures.
-						</li>
-						<li>
-							Expanded the <strong>CloudWatch</strong> dashboards, alarms, and Jest
-							test suites the team relies on to catch regressions before
-							release.
-						</li>
-						<li>
-							Mentored two interns shipping an internal KPI dashboard — coaching
-							React architecture and deployment standards.
+							Led on-call incident response across frontend, API, and data
+							layers, including restoring 1M+ rows in under two hours after a
+							source data type change broke a Snowflake pipeline, by re-running
+							Lambdas through the AWS CLI and reloading via stored procedures
+							and tasks.
 						</li>
 					</ul>
 				</article>
@@ -225,9 +234,9 @@
 				<article class="experience">
 					<header>
 						<div>
-							<h3>Founder & Engineer</h3>
+							<h3>Co-Founder & Engineer</h3>
 							<p class="company">
-								Toffee Links ·
+								ToffeeLinks ·
 								<a
 									href="https://toffeelinks.app"
 									target="_blank"
@@ -244,31 +253,33 @@
 					</header>
 					<ul>
 						<li>
-							Built and run an AI-powered football transfer-news platform in
-							production as sole engineer —
-							<strong>Next.js 15</strong>/React 19 frontend,
-							<strong>Python</strong> ingestion scanner on GCP Cloud Functions,
-							Firestore, and Stripe-billed memberships — backed by a 300-file
-							Playwright/Vitest suite gating every push.
+							Built and maintain a football transfer-news product as sole
+							engineer, with 100 to 200 daily users during transfer windows and
+							16,000+ fan votes, on <strong>Next.js</strong>/React,
+							<strong>TypeScript</strong>, <strong>Python</strong> (GCP Cloud
+							Functions), and Firestore.
 						</li>
 						<li>
-							Engineered a nightly <strong>Claude</strong> (<strong
-								>Anthropic API</strong
-							>) pipeline that triages social posts into structured JSON
-							verdicts — calibrated with examples from past admin decisions,
-							prompts composed dynamically from Firestore, and LLM entity
-							extraction replacing brittle regex.
+							Built 23 pages and 139 API routes, including fan voting, a
+							source-reliability leaderboard, share pages with dynamic OG
+							images, Firebase Auth sessions with admin and member roles, and
+							<strong>Stripe</strong> checkout with an idempotent webhook.
 						</li>
 						<li>
-							Hardened public LLM features: shared prompt & response caching,
-							server-side score clamps, prompt-injection defense, and
-							rate-limited free tiers — ~$0.003 per AI grade, ~$2/day API spend.
+							Cut the homepage from 320 requests and 3+ MB to 167 requests and 1
+							MB with server and CDN caching, gated by a Lighthouse budget.
 						</li>
 						<li>
-							Automated my own code review and QA with custom
-							<strong>Claude Code</strong> subagents and git hooks — unattended
-							cleanup PRs, security-invariant audits, and replay evals that test
-							prompt changes against past admin decisions before they ship.
+							Built a <strong>Claude</strong> (<strong>Anthropic API</strong>)
+							pipeline that triages social posts every 6 hours into structured
+							JSON for editorial review (7,000+ posts since August), with
+							caching, rate limits, and prompt-injection defense keeping API
+							spend around $2/day.
+						</li>
+						<li>
+							Automated QA with <strong>Claude Code</strong> subagents and a
+							pre-push gate running 4,500+ Vitest tests, plus Playwright and
+							pytest.
 						</li>
 					</ul>
 				</article>
@@ -288,11 +299,10 @@
 					</header>
 					<ul>
 						<li>
-							Helped build the RadicalX "ReX" AI Coach —
+							Helped build RadicalX's ReX AI tutor with
 							<strong>OpenAI APIs</strong>, Firebase Auth, and
-							<strong>Next.js</strong> server components — shipping coaching
-							features end to end and setting linting standards the team
-							adopted.
+							<strong>Next.js</strong> server components; set team lint
+							standards.
 						</li>
 					</ul>
 				</article>
@@ -302,38 +312,41 @@
 				<h2>Technical Skills</h2>
 				<div class="skills-grid">
 					<article>
+						<h3>Languages</h3>
+						<p>TypeScript, JavaScript, Python, SQL</p>
+					</article>
+					<article>
 						<h3>Frontend</h3>
 						<p>
-							React 18/19, Next.js 15, Vite, TypeScript, Redux Toolkit, Tailwind
-							CSS, Material UI, HTML5, CSS / SCSS
+							React, Next.js, Vite, Redux Toolkit, Tailwind CSS, Material UI,
+							SCSS
 						</p>
 					</article>
 					<article>
-						<h3>Backend, Cloud & Data</h3>
-						<p>
-							Node.js, Python, Flask, REST APIs, OAuth, AWS (Lambda, API
-							Gateway, Cognito, Amplify, CloudFormation, Terraform, CloudWatch,
-							S3, DynamoDB, RDS, IAM), GCP (Cloud Functions, Cloud Scheduler,
-							Firestore), PostgreSQL, Snowflake ETL, SQL, MongoDB, Stripe,
-							Firebase, Docker, Kubernetes
-						</p>
-					</article>
-					<article>
-						<h3>AI & LLM Integration</h3>
-						<p>
-							Anthropic API (Claude Opus & Haiku), prompt engineering, caching &
-							cost controls, structured outputs, few-shot prompting,
-							prompt-injection defense, LLM evals & replay testing, OpenAI API,
-							Ollama (Qwen, Llama, gpt-oss), RAG & embeddings, Claude Code
-							(subagents, hooks, scheduled agents), Kiro, MCP integrations,
-							Cursor
-						</p>
+						<h3>Backend & APIs</h3>
+						<p>Node.js, REST APIs, Boto3, OAuth, Stripe, Docker</p>
 					</article>
 					<article>
 						<h3>DevOps & Tools</h3>
 						<p>
 							CI/CD (Jenkins, GitHub Actions, Vercel), Playwright, Vitest/Jest,
-							Lighthouse CI, Git hooks & feature-branch workflows, Figma
+							Lighthouse CI, Figma
+						</p>
+					</article>
+					<article>
+						<h3>Cloud & Databases</h3>
+						<p>
+							AWS (Lambda, API Gateway, Cognito, Amplify, CloudFormation,
+							Terraform, CloudWatch, S3, DynamoDB, RDS, IAM), GCP (Cloud
+							Functions, Firestore), PostgreSQL, Snowflake, Liquibase, MongoDB,
+							Firebase
+						</p>
+					</article>
+					<article>
+						<h3>AI & LLM Integration</h3>
+						<p>
+							Anthropic API (Claude), OpenAI API, prompt engineering, structured
+							outputs, LLM evals, Ollama, Claude Code, Kiro, MCP, Cursor
 						</p>
 					</article>
 				</div>
