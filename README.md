@@ -5,7 +5,7 @@ A minimalist, ATS-friendly HTML resume focused on readability for recruiting sys
 ## Live Resume
 
 - **Resume (GitHub Pages):** https://jonathankerth.github.io/resume_plain/
-- **Direct PDF Download:** https://mypublicucket.s3.us-west-2.amazonaws.com/Jonathan+GK+Resume.pdf
+- **Direct PDF Download:** https://jonathankerth-resume.s3.us-west-2.amazonaws.com/Jonathan-Gallardo-Kerth-Resume.pdf
 
 ## Tech Stack
 
