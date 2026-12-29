@@ -172,12 +172,17 @@
 					</header>
 					<ul>
 						<li>
-							Built a new full-stack outage dashboard, including the
-							<strong>Python</strong> API endpoints and
-							<strong>PostgreSQL</strong>
-							queries, that outage coordinators and leadership use to track open
-							and restored outages by location and feeder (15 daily users, up to
-							150 during storms).
+							Helped build the storm-prediction tool from scratch across the
+							full stack (<strong>React</strong>, data pipeline,
+							<strong>AWS Amplify</strong>, Cognito, Jenkins CI/CD), which
+							meteorologists use to stage crews and predict damage before a
+							storm.
+						</li>
+						<li>
+							Built a new full-stack page on the outage dashboard (React UI,
+							<strong>Python</strong> API, <strong>PostgreSQL</strong> queries)
+							showing outages by location and feeder, and clarified storm vs.
+							planned outage filters (15 daily users, up to 150 in storms).
 						</li>
 						<li>
 							Fixed outage pages timing out at the 30-second Lambda limit on ~1M
@@ -187,17 +192,15 @@
 							cutting worst-case loads to 15 seconds.
 						</li>
 						<li>
-							Helped build the storm-prediction tool from scratch, a Vite +
-							<strong>React</strong> UI meteorologists use to decide how many
-							crews to stage before a storm and to predict damage to poles,
-							wires, and trees, with day-2 support on
-							<strong>AWS Amplify</strong>, Cognito, and Jenkins CI/CD.
+							Met with dispatchers to learn why equipment assignment went
+							unused, then replaced its 30-second reload on every save with
+							optimistic updates in <strong>React</strong>, saving each of 12
+							dispatchers 5 to 10 minutes a day.
 						</li>
 						<li>
-							Developed UI features across the real-time crew-dispatch dashboard
-							operators use to track field crews, including the live
-							<strong>AWS Location Services</strong> map and high-volume MUI
-							DataGrid, wired to <strong>API Gateway</strong> services behind
+							Developed features for the real-time crew-dispatch dashboard
+							operators use to track field crews, including new crew types,
+							wired to <strong>API Gateway</strong> services behind
 							Cognito-scoped access.
 						</li>
 						<li>
@@ -216,18 +219,11 @@
 						</li>
 						<li>
 							Built and maintained <strong>Python</strong> AWS
-							<strong>Lambda</strong> services (Boto3) with CloudFormation and
-							<strong>Terraform</strong> behind company-wide
-							<strong>Snowflake</strong> reporting, refreshing millions of rows
-							every 15 minutes, including the pipeline for the storm-prediction
-							tool.
-						</li>
-						<li>
-							Led on-call incident response across frontend, API, and data
-							layers, including restoring 1M+ rows in under two hours after a
-							source data type change broke a Snowflake pipeline, by re-running
-							Lambdas through the AWS CLI and reloading via stored procedures
-							and tasks.
+							<strong>Lambda</strong> pipelines (<strong>Terraform</strong>,
+							CloudFormation) behind company-wide
+							<strong>Snowflake</strong> reporting, and led on-call response,
+							including restoring 1M+ rows in under two hours after a source
+							data type change.
 						</li>
 					</ul>
 				</article>
